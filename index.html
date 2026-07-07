@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-fullscreen">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Beardie Feast</title>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -396,7 +396,7 @@ function updateSnakes(dt) {
             // Inject snake venom — green strobe + slow + tick damage
             gs.snakeVenomed=true; gs.snakeVenomTime=5; gs.snakeVenomDmgT=0;
             gs.shakeAmt=Math.max(gs.shakeAmt,0.9);
-            let ka=Math.atan2(gs.py-s.y,gs.px-s.x)+Math.PI;
+            let ka=Math.atan2(gs.py-s.y,gs.px-s.x);
             gs.knockVx+=Math.cos(ka)*10; gs.knockVy+=Math.sin(ka)*10;
             spawnParticles(gs.px,gs.py,10,'#40c840');
             s.state='retreat'; s.stateT=2.2;
